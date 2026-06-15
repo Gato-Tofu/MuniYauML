@@ -1,0 +1,16 @@
+# Android
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+
+# API Keys - NUNCA subir
+# Asegúrate de reemplazar TU_API_KEY_AQUI en GeminiApi.kt con tu propia key
