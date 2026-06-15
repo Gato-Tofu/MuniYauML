@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_dashboard">
+
+    <fragment android:id="@+id/nav_dashboard"
+        android:name="com.muniyau.ml.ui.dashboard.DashboardFragment"
+        android:label="Dashboard"/>
+
+    <fragment android:id="@+id/nav_clasificador"
+        android:name="com.muniyau.ml.ui.clasificador.ClasificadorFragment"
+        android:label="Clasificador ML"/>
+
+    <fragment android:id="@+id/nav_tramites"
+        android:name="com.muniyau.ml.ui.tramites.TramitesFragment"
+        android:label="Trámites"/>
+
+    <fragment android:id="@+id/nav_portal"
+        android:name="com.muniyau.ml.ui.portal.PortalFragment"
+        android:label="Portal"/>
+
+    <fragment android:id="@+id/nav_alertas"
+        android:name="com.muniyau.ml.ui.alertas.AlertasFragment"
+        android:label="Alertas"/>
+
+</navigation>

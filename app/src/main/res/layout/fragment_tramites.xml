@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F3F4F6">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="#1E3A8A" android:padding="14dp" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="📋 Gestión de Trámites"
+            android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="12dp" android:orientation="vertical"
+        android:background="@android:color/white">
+
+        <EditText android:id="@+id/et_buscar"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="🔍 Buscar por expediente, nombre o tipo..."
+            android:inputType="text" android:padding="10dp"
+            android:background="@drawable/bg_edittext"
+            android:textSize="13sp" android:layout_marginBottom="10dp"/>
+
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:scrollbars="none">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <com.google.android.material.chip.Chip android:id="@+id/chip_todos"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Todos" android:layout_marginEnd="6dp"
+                    style="@style/Widget.Material3.Chip.Filter"/>
+                <com.google.android.material.chip.Chip android:id="@+id/chip_recibido"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Recibido" android:layout_marginEnd="6dp"
+                    style="@style/Widget.Material3.Chip.Filter"/>
+                <com.google.android.material.chip.Chip android:id="@+id/chip_en_proceso"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="En proceso" android:layout_marginEnd="6dp"
+                    style="@style/Widget.Material3.Chip.Filter"/>
+                <com.google.android.material.chip.Chip android:id="@+id/chip_observado"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Observado" android:layout_marginEnd="6dp"
+                    style="@style/Widget.Material3.Chip.Filter"/>
+                <com.google.android.material.chip.Chip android:id="@+id/chip_aprobado"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Aprobado"
+                    style="@style/Widget.Material3.Chip.Filter"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <TextView android:id="@+id/tv_conteo"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="15 trámites" android:textSize="11sp"
+            android:textColor="#6B7280" android:layout_marginTop="6dp"/>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_tramites"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"/>
+
+</LinearLayout>

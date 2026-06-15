@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_alerta"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="1dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+
+        <TextView android:id="@+id/tv_icono"
+            android:layout_width="32dp" android:layout_height="32dp"
+            android:text="🔴" android:textSize="20sp"
+            android:gravity="center" android:layout_marginEnd="10dp"/>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/tv_titulo"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Título" android:textSize="13sp" android:textStyle="bold"
+                android:layout_marginBottom="2dp"/>
+            <TextView android:id="@+id/tv_descripcion"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Descripción" android:textSize="12sp"
+                android:textColor="#374151" android:layout_marginBottom="4dp"
+                android:lineSpacingExtra="2dp"/>
+            <TextView android:id="@+id/tv_tiempo"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="hace X" android:textSize="11sp" android:textColor="#9CA3AF"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_dashboard"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="Dashboard"/>
+    <item android:id="@+id/nav_clasificador"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Clasificador"/>
+    <item android:id="@+id/nav_tramites"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Trámites"/>
+    <item android:id="@+id/nav_portal"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Portal"/>
+    <item android:id="@+id/nav_alertas"
+        android:icon="@android:drawable/ic_dialog_alert"
+        android:title="Alertas"/>
+</menu>

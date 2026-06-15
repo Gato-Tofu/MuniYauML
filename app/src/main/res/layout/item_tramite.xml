@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="1dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="12dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="6dp">
+            <TextView android:id="@+id/tv_expediente"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="YAU-2025-0000"
+                android:textSize="11sp" android:textColor="#6B7280"
+                android:fontFamily="monospace"/>
+            <TextView android:id="@+id/tv_estado"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Estado" android:textSize="11sp" android:textStyle="bold"
+                android:paddingStart="8dp" android:paddingEnd="8dp"
+                android:paddingTop="2dp" android:paddingBottom="2dp"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/tv_tipo"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Tipo de trámite" android:textSize="14sp" android:textStyle="bold"
+            android:layout_marginBottom="2dp"/>
+
+        <TextView android:id="@+id/tv_ciudadano"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Ciudadano" android:textSize="12sp" android:textColor="#374151"
+            android:layout_marginBottom="6dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Score ML" android:textSize="10sp" android:textColor="#9CA3AF"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <ProgressBar android:id="@+id/progress_score"
+                        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+                        android:layout_width="0dp" android:layout_height="6dp"
+                        android:layout_weight="1" android:max="100"
+                        android:layout_marginEnd="6dp"/>
+                    <TextView android:id="@+id/tv_score"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="0" android:textSize="13sp" android:textStyle="bold"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="vertical" android:gravity="end"
+                android:layout_marginStart="12dp">
+                <TextView android:id="@+id/tv_area"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Área" android:textSize="11sp" android:textColor="#6B7280"
+                    android:gravity="end"/>
+                <TextView android:id="@+id/tv_ingreso"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Fecha" android:textSize="10sp" android:textColor="#9CA3AF"
+                    android:gravity="end"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
